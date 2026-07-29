@@ -1,0 +1,25 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: bff-server
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://ms-auth:8080
+services:
+  ms-cliente:
+    url: http://ms-cliente:8081
+  ms-producto:
+    url: http://ms-producto:8082
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+    tagsSorter: alpha
+app:
+  encrypt:
+    secret-key: ${ENCRYPT_SECRET_KEY}

@@ -1,0 +1,21 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: ms-cliente
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/client_db
+      auto-index-creation: true
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+    tagsSorter: alpha

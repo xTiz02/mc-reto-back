@@ -1,0 +1,8 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: ms-auth
+app:
+  auth-server:
+    issuer: http://ms-auth:8080
